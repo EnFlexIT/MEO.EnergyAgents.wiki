@@ -7,7 +7,7 @@ This page intends to guide you through the developments that were required by th
 3. **Execute the MEO-project from your IDE.** If installed successfully, you can run the MEO project from your development environment. In addition, you are in principle also able to participate in development projects for energy agents and their runtime environment.
 
 ### In the following we describe our development steps in chronological order.
-1. [Setting up the basic project structure](./Structure-of-Eclipse-Projects).
+1. [Setting up the basic project structure](./Structure-of-Projects).
 2. Import topologies of electrical networks. 
 3. Import load data for nodes.
 
